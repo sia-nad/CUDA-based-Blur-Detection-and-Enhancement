@@ -6,23 +6,23 @@ This project implements a complete C-style CUDA pipeline for blur detection and 
 
 ```text
 cuda_blur_project/
-├── CMakeLists.txt
-├── README.md
-├── include/
-│   ├── blur_detection.cuh
-│   ├── image_enhancement.cuh
-│   ├── utils.cuh
-│   ├── stb_image.h
-│   └── stb_image_write.h
-├── src/
-│   ├── main.cu
-│   ├── blur_detection.cu
-│   ├── image_enhancement.cu
-│   └── utils.cu
-├── cpu_reference/
-│   ├── cpu_blur_detection.c
-│   └── cpu_image_enhancement.c
-└── results/
+|-- CMakeLists.txt
+|-- README.md
+|-- include/
+|   |-- blur_detection.cuh
+|   |-- image_enhancement.cuh
+|   |-- utils.cuh
+|   |-- stb_image.h
+|   `-- stb_image_write.h
+|-- src/
+|   |-- main.cu
+|   |-- blur_detection.cu
+|   |-- image_enhancement.cu
+|   `-- utils.cu
+|-- cpu_reference/
+|   |-- cpu_blur_detection.c
+|   `-- cpu_image_enhancement.c
+`-- results/
 ```
 
 ## Features
